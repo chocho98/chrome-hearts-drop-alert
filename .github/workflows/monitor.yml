@@ -1,6 +1,9 @@
 name: Chrome Hearts Monitor
 
 on:
+  # Temporary fallback: keep the monitor alive hourly until cron-job.org is connected.
+  schedule:
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       send_test_notification:
